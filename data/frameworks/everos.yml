@@ -1,0 +1,4 @@
+name: EverOS
+repo: https://github.com/EverMind-AI/EverOS
+section: Memory & Context
+description: Portable agent memory stored as editable Markdown
